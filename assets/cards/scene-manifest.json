@@ -1,0 +1,127 @@
+[
+  {
+    "kind": "hardware",
+    "source": "real-card-01.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/hardware-01.png"
+  },
+  {
+    "kind": "devices",
+    "source": "real-card-01.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/devices-01.png"
+  },
+  {
+    "kind": "storage",
+    "source": "real-card-01.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/storage-01.png"
+  },
+  {
+    "kind": "software",
+    "source": "real-card-01.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/software-01.png"
+  },
+  {
+    "kind": "programming",
+    "source": "real-card-01.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/programming-01.png"
+  },
+  {
+    "kind": "hardware",
+    "source": "real-card-02.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/hardware-02.png"
+  },
+  {
+    "kind": "devices",
+    "source": "real-card-02.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/devices-02.png"
+  },
+  {
+    "kind": "storage",
+    "source": "real-card-02.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/storage-02.png"
+  },
+  {
+    "kind": "software",
+    "source": "real-card-02.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/software-02.png"
+  },
+  {
+    "kind": "programming",
+    "source": "real-card-02.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/programming-02.png"
+  },
+  {
+    "kind": "hardware",
+    "source": "real-card-03.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/hardware-03.png"
+  },
+  {
+    "kind": "devices",
+    "source": "real-card-03.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/devices-03.png"
+  },
+  {
+    "kind": "storage",
+    "source": "real-card-03.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/storage-03.png"
+  },
+  {
+    "kind": "software",
+    "source": "real-card-03.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/software-03.png"
+  },
+  {
+    "kind": "programming",
+    "source": "real-card-03.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/programming-03.png"
+  },
+  {
+    "kind": "hardware",
+    "source": "real-card-04.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/hardware-04.png"
+  },
+  {
+    "kind": "devices",
+    "source": "real-card-04.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/devices-04.png"
+  },
+  {
+    "kind": "storage",
+    "source": "real-card-04.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/storage-04.png"
+  },
+  {
+    "kind": "software",
+    "source": "real-card-04.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/software-04.png"
+  },
+  {
+    "kind": "programming",
+    "source": "real-card-04.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/programming-04.png"
+  },
+  {
+    "kind": "hardware",
+    "source": "real-card-05.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/hardware-05.png"
+  },
+  {
+    "kind": "devices",
+    "source": "real-card-05.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/devices-05.png"
+  },
+  {
+    "kind": "storage",
+    "source": "real-card-05.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/storage-05.png"
+  },
+  {
+    "kind": "software",
+    "source": "real-card-05.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/software-05.png"
+  },
+  {
+    "kind": "programming",
+    "source": "real-card-05.png",
+    "file": "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/scenes/programming-05.png"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-06-04T03:05:58.418Z",
+  "prompt": "Create 5 distinct photorealistic 16:9 website card images for a Spanish technology portfolio about computer systems.\n\nStyle: realistic editorial/product photography, cinematic macro detail, premium educational portfolio asset, sharp focus, real materials, impressive modern lighting.\nVisual identity: subtle accents inspired by cyan, coral, warm yellow, violet and green lighting, but each image must look real and photographic, not illustrated.\nComposition: suitable as a card thumbnail, main subject centered, generous cropping safety, high contrast, shallow depth of field where appropriate.\nMake the five images cover these themes: 1 motherboard and CPU/RAM macro, 2 input/output desktop devices, 3 storage electronics and SSD hardware, 4 software workspace with monitor and apps represented abstractly, 5 programming/cybersecurity diagnostics workstation.\nConstraints: no readable text, no logos, no brand names, no watermark, no people, no hands, no distorted labels, no messy clutter.",
+  "files": [
+    "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/real-card-01.png",
+    "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/real-card-02.png",
+    "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/real-card-03.png",
+    "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/real-card-04.png",
+    "C:/Users/ADMIN/Documents/TARJETA MADRE/assets/cards/real-card-05.png"
+  ]
+}

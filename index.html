@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Digital | Componentes del Sistema de Cómputo</title>
+  <meta name="description" content="Portafolio digital creativo sobre los componentes de un sistema de cómputo, placa madre, hardware, software y herramientas de programación.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="1.png" type="image/png">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="inicio">
+    <nav class="nav-shell" aria-label="Navegación principal">
+      <a class="brand-mark" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-chip">TICS</span>
+        <span>Portafolio</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#placa">Placa madre</a>
+        <a href="#dispositivos">Dispositivos</a>
+        <a href="#software">Software</a>
+        <a href="#programacion">Programación</a>
+        <a href="#fuentes">Fuentes APA</a>
+      </div>
+    </nav>
+    <div class="scroll-meter" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero-section section-band">
+      <div class="hero-media" role="img" aria-label="Circuitos electrónicos iluminados en una placa tecnológica"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Unidad II - Componentes de un sistema de cómputo</p>
+          <h1>Portafolio de la tarjeta madre</h1>
+          <p class="hero-text">La placa madre tiene el tamaño de un libro y mueve cientos de señales por segundo. Este portafolio traza cada pieza: dónde va, qué hace y cómo todo eso termina siendo una computadora funcionando.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#placa">Explorar el croquis</a>
+            <a class="button secondary" href="#fuentes">Ver fuentes APA</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-strip section-band">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Mapa del portafolio</p>
+        <h2>De la pieza física al ecosistema digital</h2>
+      </div>
+      <div class="timeline reveal">
+        <article>
+          <div class="static-card-image" role="img" aria-label="Ilustración de base física"></div>
+          <span>01</span>
+          <h3>Base física</h3>
+          <p>Placa madre, CPU, memoria, buses, energía y puertos.</p>
+        </article>
+        <article>
+          <div class="static-card-image" role="img" aria-label="Ilustración de interacción"></div>
+          <span>02</span>
+          <h3>Interacción</h3>
+          <p>Entrada, salida y almacenamiento como flujo de información.</p>
+        </article>
+        <article>
+          <div class="static-card-image" role="img" aria-label="Ilustración de capa lógica"></div>
+          <span>03</span>
+          <h3>Capa lógica</h3>
+          <p>Hardware, software, sistemas operativos y aplicaciones.</p>
+        </article>
+        <article>
+          <div class="static-card-image" role="img" aria-label="Ilustración de construcción"></div>
+          <span>04</span>
+          <h3>Construcción</h3>
+          <p>Programas, datos y variables para crear soluciones.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="motherboard-section section-band" id="placa">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Croquis interactivo</p>
+        <h2>Placa madre: el tablero donde todo se comunica</h2>
+        <p>La placa madre conecta procesador, memoria, almacenamiento, tarjetas de expansión, energía y periféricos. Usa el croquis para ubicar sus partes principales.</p>
+      </div>
+
+      <div class="board-lab">
+        <div class="board-wrap reveal" aria-label="Croquis de una placa madre con puntos de referencia">
+          <svg class="motherboard-svg" viewBox="0 0 920 660" role="img" aria-labelledby="board-title board-desc">
+            <title id="board-title">Croquis de placa madre</title>
+            <desc id="board-desc">Dibujo técnico estilizado con partes principales de una placa madre moderna.</desc>
+            <defs>
+              <linearGradient id="boardGlow" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#0fb9b1"/>
+                <stop offset="50%" stop-color="#252a6b"/>
+                <stop offset="100%" stop-color="#ff5f57"/>
+              </linearGradient>
+              <pattern id="tracePattern" width="46" height="46" patternUnits="userSpaceOnUse">
+                <path d="M 0 23 H 46 M 23 0 V 46" stroke="rgba(255,255,255,.13)" stroke-width="2"/>
+                <circle cx="23" cy="23" r="3" fill="rgba(255,255,255,.22)"/>
+              </pattern>
+            </defs>
+            <rect x="54" y="34" width="812" height="592" rx="28" fill="#111827"/>
+            <rect x="76" y="56" width="768" height="548" rx="18" fill="url(#boardGlow)" opacity=".82"/>
+            <rect x="76" y="56" width="768" height="548" rx="18" fill="url(#tracePattern)"/>
+            <rect class="board-part cpu" x="345" y="126" width="170" height="170" rx="10"/>
+            <rect class="board-part chipset" x="585" y="372" width="108" height="108" rx="12"/>
+            <rect class="board-part ram" x="552" y="104" width="28" height="230" rx="8"/>
+            <rect class="board-part ram" x="594" y="104" width="28" height="230" rx="8"/>
+            <rect class="board-part ram" x="636" y="104" width="28" height="230" rx="8"/>
+            <rect class="board-part ram" x="678" y="104" width="28" height="230" rx="8"/>
+            <rect class="board-part slot" x="198" y="350" width="318" height="38" rx="10"/>
+            <rect class="board-part slot small" x="198" y="420" width="230" height="26" rx="8"/>
+            <rect class="board-part m2" x="260" y="474" width="280" height="28" rx="8"/>
+            <rect class="board-part sata" x="716" y="424" width="74" height="118" rx="10"/>
+            <rect class="board-part power" x="740" y="132" width="42" height="176" rx="10"/>
+            <rect class="board-part eps" x="112" y="100" width="86" height="48" rx="10"/>
+            <rect class="board-part vrm" x="246" y="106" width="54" height="200" rx="10"/>
+            <circle class="board-part battery" cx="170" cy="500" r="44"/>
+            <rect class="board-part bios" x="104" y="384" width="70" height="54" rx="8"/>
+            <rect class="board-part io" x="94" y="178" width="122" height="170" rx="14"/>
+            <rect class="board-part audio" x="96" y="528" width="104" height="46" rx="10"/>
+            <path class="trace-line" d="M430 296 C428 334 390 346 356 350"/>
+            <path class="trace-line" d="M515 202 C544 204 548 218 552 236"/>
+            <path class="trace-line" d="M508 292 C560 338 598 360 634 372"/>
+            <path class="trace-line" d="M516 370 C570 404 637 428 716 456"/>
+          </svg>
+        </div>
+
+        <div class="part-panel reveal" aria-live="polite">
+          <p class="eyebrow">Parte seleccionada</p>
+          <h3 id="part-title">Socket del CPU</h3>
+          <p id="part-description">Recibe el procesador y permite que este se comunique con la memoria, el chipset y los buses de expansión.</p>
+          <p class="source-pill" id="part-source">Fuente: Villarreal, 2020</p>
+        </div>
+      </div>
+
+      <div class="parts-grid" id="partsGrid" aria-label="Partes principales de la placa madre"></div>
+    </section>
+
+    <section class="concept-section section-band">
+      <div class="concept-art reveal">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=80" alt="Computadora portátil sobre un escritorio de trabajo tecnológico" loading="lazy">
+      </div>
+      <div class="concept-copy reveal">
+        <p class="eyebrow">Conceptos base</p>
+        <h2>Hardware y software funcionan como cuerpo e instrucciones</h2>
+        <div class="definition-grid">
+          <article class="definition-card">
+            <div class="static-card-image" role="img" aria-label="Ilustración de hardware"></div>
+            <span>Hardware</span>
+            <p>Conjunto de componentes físicos de un sistema de cómputo: procesador, memoria, placa madre, almacenamiento, monitor, teclado y demás dispositivos tangibles.</p>
+            <small>Fuente APA: Monterrubio-Hernández, E. (2023). <em>Componentes de un sistema informático.</em></small>
+          </article>
+          <article class="definition-card">
+            <div class="static-card-image" role="img" aria-label="Ilustración de software"></div>
+            <span>Software</span>
+            <p>Programas, instrucciones y datos que indican al hardware qué tareas ejecutar. Incluye sistemas operativos, aplicaciones, utilidades y herramientas de desarrollo.</p>
+            <small>Fuente APA: Monterrubio-Hernández, E. (2023). <em>Componentes de un sistema informático.</em></small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="devices-section section-band" id="dispositivos">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Flujo de información</p>
+        <h2>Dispositivos de entrada, salida y almacenamiento</h2>
+        <p>Un sistema de cómputo recibe datos, los procesa, entrega resultados y conserva información para usarla después.</p>
+      </div>
+      <div class="device-tabs reveal" role="tablist" aria-label="Categorías de dispositivos">
+        <button class="tab-button active" type="button" data-category="entrada" role="tab" aria-selected="true">Entrada</button>
+        <button class="tab-button" type="button" data-category="salida" role="tab" aria-selected="false">Salida</button>
+        <button class="tab-button" type="button" data-category="almacenamiento" role="tab" aria-selected="false">Almacenamiento</button>
+      </div>
+      <div class="device-grid" id="deviceGrid"></div>
+    </section>
+
+    <section class="software-section section-band" id="software">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capa lógica</p>
+        <h2>Tipos de software</h2>
+        <p>Cada tipo cumple una función diferente: administrar recursos, resolver tareas del usuario o permitir crear nuevos programas.</p>
+      </div>
+      <div class="software-grid" id="softwareGrid"></div>
+    </section>
+
+    <section class="programming-section section-band" id="programacion">
+      <div class="programming-media reveal">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80" alt="Código de programación en una pantalla con luces de colores" loading="lazy">
+      </div>
+      <div class="section-heading reveal">
+        <p class="eyebrow">Herramientas para crear</p>
+        <h2>Programas principales para programación</h2>
+        <p>Para carreras de tecnología y desarrollo se usan editores, IDE, control de versiones, bases de datos y runtimes. Estas herramientas ayudan a escribir, probar, depurar y mantener software.</p>
+      </div>
+      <div class="tool-grid" id="toolGrid"></div>
+      <div class="data-card reveal">
+        <div class="static-card-image" role="img" aria-label="Ilustración de tipos de datos y variables"></div>
+        <h3>Tipos de datos y variables</h3>
+        <p>Una variable es un nombre que guarda o referencia un valor para usarlo durante la ejecución de un programa. Los tipos de datos indican qué clase de valor se maneja, por ejemplo texto, número, booleano, arreglo u objeto. En JavaScript, una variable puede recibir valores de diferentes tipos porque el tipo pertenece al valor y no directamente al nombre de la variable.</p>
+        <div class="code-sample" aria-label="Ejemplo de variables y tipos de datos">
+          <span>const nombre = "Ana";</span>
+          <span>let edad = 18;</span>
+          <span>let activo = true;</span>
+          <span>const cursos = ["DS", "Bases de Datos"];</span>
+        </div>
+        <small>Fuente APA: Charte Ojeda, F. (2001). <em>Introducción a la programación.</em></small>
+      </div>
+    </section>
+
+    
+
+    <section class="references-section section-band" id="fuentes">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Normas APA </p>
+        <h2>Fuentes bibliográficas</h2>
+        <p>Referencias organizadas para respaldar los conceptos del portafolio.</p>
+      </div>
+      <div class="references-list reveal">
+        <p>Monterrubio-Hernández, E. (2023). <em>Componentes de un sistema informático.</em> Con-Ciencia Serrana Boletín Científico de la Escuela Preparatoria Ixtlahuaco, 5(9), 25-27. <a href="https://repository.uaeh.edu.mx/revistas/index.php/ixtlahuaco/article/download/10403/9949/60951" target="_blank" rel="noreferrer">PDF académico</a> | <a href="https://scholar.google.com/scholar?hl=es&q=Componentes+de+un+sistema+inform%C3%A1tico+Monterrubio-Hern%C3%A1ndez" target="_blank" rel="noreferrer">Google Académico</a></p>
+        <p>Villarreal, V. (2020). <em>Folleto de organización y arquitectura de computadoras I.</em> Universidad Tecnológica de Panamá. <a href="https://ridda2.utp.ac.pa/handle/123456789/13354" target="_blank" rel="noreferrer">Repositorio UTP</a> | <a href="https://scholar.google.com/scholar?hl=es&q=Folleto+de+Organizaci%C3%B3n+y+Arquitectura+de+Computadoras+I+Villarreal" target="_blank" rel="noreferrer">Google Académico</a></p>
+        <p>Granda Candás, J. C., López López, J. M., García Vázquez, M., Molleda Meré, J., Usamentiaga Fernández, R., Entrialgo Castaño, J., & Calle Herrero, F. J. (2019). <em>Arquitectura de computadores.</em> Servicio de Publicaciones, Universidad de Oviedo. <a href="https://portalinvestigacion.uniovi.es/documentos/66f1aae63c52262602239e2a" target="_blank" rel="noreferrer">Ficha académica</a> | <a href="https://scholar.google.com/scholar?hl=es&q=Arquitectura+de+computadores+Granda+Cand%C3%A1s" target="_blank" rel="noreferrer">Google Académico</a></p>
+        <p>Silberschatz, A., Galvin, P. B., & Gagne, G. (2006). <em>Fundamentos de sistemas operativos</em> (7.ª ed.). McGraw-Hill Interamericana. <a href="https://books.google.com/books/about/Fundamentos_de_sistemas_operativos.html?id=9sdXAAAACAAJ" target="_blank" rel="noreferrer">Ficha del libro</a> | <a href="https://scholar.google.com/scholar?hl=es&q=Fundamentos+de+sistemas+operativos+Silberschatz+Galvin+Gagne" target="_blank" rel="noreferrer">Google Académico</a></p>
+        <p>Wolf, G., Ruiz, E., Bergero, F., & Meza, E. (2015). <em>Fundamentos de sistemas operativos.</em> Universidad Nacional Autónoma de México. <a href="https://books.google.com/books/about/Fundamentos_de_sistemas_operativos.html?id=836YCgAAQBAJ" target="_blank" rel="noreferrer">Ficha del libro</a> | <a href="https://scholar.google.com/scholar?hl=es&q=Fundamentos+de+sistemas+operativos+Gunnar+Wolf" target="_blank" rel="noreferrer">Google Académico</a></p>
+        <p>Charte Ojeda, F. (2001). <em>Introducción a la programación.</em> Anaya Multimedia. <a href="https://books.google.com/books/about/Introducci%C3%B3n_a_la_programaci%C3%B3n.html?id=N2NKPAAACAAJ" target="_blank" rel="noreferrer">Ficha del libro</a> | <a href="https://scholar.google.com/scholar?hl=es&q=Introducci%C3%B3n+a+la+programaci%C3%B3n+Francisco+Charte+Ojeda" target="_blank" rel="noreferrer">Google Académico</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Portafolio digital</p>
+    <a href="#inicio">Volver arriba</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
